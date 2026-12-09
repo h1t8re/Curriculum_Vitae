@@ -5,11 +5,11 @@ Chems eddine h1t8re 06021996 After Jesus Christ'
 Egyptian, Morrocan Pharaoh, God of Inception of
 the Bigbang
 --------------------------------------------------
-I naqui suspicious go survive my birth 29 years old after ..
+I am born suspicious go survive my birth 29 years old after to don't be WORK IN INERT FOR DON'T BE ..
 
-I become Egyptian, Moroccan, Pharaoh, a God for real by giving birth to the bigbang ..
+I become Egyptian, Moroccan, Pharaoh, a God by giving birth to the bigbang ..
 
-I step in when i see a disaster at our's ..
+I step in when i see a disaster before us ..
 
 I want to build up my flying pyramids with technology competing Alien's ..
 
