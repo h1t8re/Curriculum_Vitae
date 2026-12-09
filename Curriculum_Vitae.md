@@ -1,4 +1,4 @@
-Chems eddine h1t8re 06021996 After Jesus Christ'e
+Chems eddine h1t8re 06021996 After Jesus Christ'
 <img src="./the_sun_emoji.jpg" width="40" height="40">
 <img src="./religion_symbols.jpg" width="40" height="40">
 ==================================================
