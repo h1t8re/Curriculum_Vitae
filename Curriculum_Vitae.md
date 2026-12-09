@@ -80,4 +80,4 @@ I want to build up my flying pyramids with technology competing Alien's ..
 > 
 > ![h1t8re linkedin](www.linkedin.com/in/chems-eddine-l-148b363b0)
 >
->![h1t8re website](https://h1t8re.github.io/mr-borguate/)
+>![Mr.Borguate website](https://h1t8re.github.io/mr-borguate/)
