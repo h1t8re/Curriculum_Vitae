@@ -71,9 +71,13 @@ I want to build up my flying pyramids with technology competing Alien's ..
 > Creator of strcmp from the stdlib of C hendling consciousness of AI|RI
 > 
 > Entering to life Humain Being Technology competing Alien's
-> 
+>
+> Hendling Humain Being Augmentation's
+>
 > ### Links
 > 
 > ![github.com/h1t8re](https://www.github.com/h1t8re)
 > 
 > ![h1t8re linkedin](www.linkedin.com/in/chems-eddine-l-148b363b0)
+>
+>![h1t8re website](https://h1t8re.github.io/mr-borguate/)
